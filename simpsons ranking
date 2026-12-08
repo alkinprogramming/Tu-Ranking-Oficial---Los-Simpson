@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tu Ranking Oficial - Los Simpson</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', 'Comic Sans MS', sans-serif;
+            background: radial-gradient(circle at top, #ffe94d 0%, #ffd400 40%, #f5b800 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 720px;
+            background: #fffdf2;
+            border: 8px solid #1a1a1a;
+            border-radius: 24px;
+            box-shadow: 14px 14px 0 rgba(0, 0, 0, 0.85);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #1a1a1a;
+            color: #ffd400;
+            text-align: center;
+            padding: 28px 20px 22px;
+            position: relative;
+        }
+
+        .header::after {
+            content: "";
+            position: absolute;
+            bottom: -14px;
+            left: 0;
+            right: 0;
+            height: 14px;
+            background: repeating-linear-gradient(90deg, #ffd400 0 30px, #1a1a1a 30px 60px);
+        }
+
+        .header h1 {
+            font-size: 2.1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-shadow: 3px 3px 0 #e63946;
+        }
+
+        .header p {
+            margin-top: 8px;
+            color: #fff;
+            font-size: 0.95rem;
+            font-style: italic;
+            opacity: 0.85;
+        }
+
+        .list {
+            padding: 26px 22px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #fff;
+            border: 3px solid #1a1a1a;
+            border-radius: 14px;
+            padding: 12px 16px;
+            box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.15);
+            transition: transform 0.15s ease;
+        }
+
+        .item:hover {
+            transform: translateX(6px);
+        }
+
+        .num {
+            flex: 0 0 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            font-weight: bold;
+            color: #fff;
+            border-radius: 50%;
+            border: 3px solid #1a1a1a;
+            background: #457b9d;
+        }
+
+        /* Colores tipo medalla para el top 3 */
+        .item:nth-child(1) .num {
+            background: #ffd400;
+            color: #1a1a1a;
+        }
+
+        .item:nth-child(2) .num {
+            background: #c0c0c0;
+            color: #1a1a1a;
+        }
+
+        .item:nth-child(3) .num {
+            background: #cd7f32;
+        }
+
+        .item:nth-child(1) {
+            background: #fffbe0;
+            border-color: #e6b800;
+        }
+
+        .emoji {
+            font-size: 1.6rem;
+            flex: 0 0 auto;
+        }
+
+        .text {
+            flex: 1;
+        }
+
+        .name {
+            font-size: 1.05rem;
+            font-weight: bold;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .desc {
+            font-size: 0.86rem;
+            color: #555;
+            margin-top: 2px;
+            line-height: 1.3;
+        }
+
+        .footer {
+            background: #1a1a1a;
+            color: #ffd400;
+            text-align: center;
+            padding: 14px;
+            font-size: 0.85rem;
+            font-style: italic;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h1>🏆 Tu Ranking Oficial 🏆</h1>
+            <p>Los Simpson — edición definitiva</p>
+        </div>
+
+        <div class="list">
+            <div class="item">
+                <div class="num">1</div>
+                <div class="emoji">👑</div>
+                <div class="text">
+                    <div class="name">Homer</div>
+                    <div class="desc">El rey absoluto de la comedia.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">2</div>
+                <div class="emoji">🍼</div>
+                <div class="text">
+                    <div class="name">Maggie</div>
+                    <div class="desc">La pequeña mente maestra silenciosa.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">3</div>
+                <div class="emoji">🛹</div>
+                <div class="text">
+                    <div class="name">Bart</div>
+                    <div class="desc">El gamberro con corazón.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">4</div>
+                <div class="emoji">🎷</div>
+                <div class="text">
+                    <div class="name">Lisa</div>
+                    <div class="desc">El contrapunto intelectual y la voz de la razón.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">5</div>
+                <div class="emoji">💙</div>
+                <div class="text">
+                    <div class="name">Marge</div>
+                    <div class="desc">El pilar que aguanta toda la locura familiar.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">6</div>
+                <div class="emoji">🏪</div>
+                <div class="text">
+                    <div class="name">Apu</div>
+                    <div class="desc">Un icono de los mejores años del Badulaque.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">7</div>
+                <div class="emoji">🏡</div>
+                <div class="text">
+                    <div class="name">Flanders</div>
+                    <div class="desc">El vecino perfecto para desesperar a Homer.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">8</div>
+                <div class="emoji">🌿</div>
+                <div class="text">
+                    <div class="name">Bob Patiño</div>
+                    <div class="desc">El villano teatral definitivo y sus rastrillos.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">9</div>
+                <div class="emoji">📋</div>
+                <div class="text">
+                    <div class="name">Skinner</div>
+                    <div class="desc">La víctima favorita de Bart y de su propia madre.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="num">10</div>
+                <div class="emoji">💼</div>
+                <div class="text">
+                    <div class="name">Burns</div>
+                    <div class="desc">La encarnación del mal cómico absoluto ("Excelente...").</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">Springfield nunca fue tan bien clasificado ⭐</div>
+    </div>
+
+</body>
+
+</html>
